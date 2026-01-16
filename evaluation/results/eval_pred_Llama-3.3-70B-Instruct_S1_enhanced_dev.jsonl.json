@@ -1,0 +1,6836 @@
+{
+  "metrics_overall": {
+    "lookup_table": {
+      "value_em": 0.9061538461538462,
+      "unit_match": 0.8846153846153846,
+      "vu_em": 0.8676923076923077,
+      "evidence_f1": 0.9246153846153846
+    },
+    "lookup_text": {
+      "semantic_f1": 0.3835633464119603,
+      "evidence_f1": 0.07579787234042554,
+      "para_match": 0.45744680851063824
+    },
+    "arithmetic": {
+      "math_recompute": 0.7111111111111111,
+      "evidence_f1": 0.8592923280423278
+    },
+    "insight": {
+      "answer_sem_f1": 0.020197272954689673,
+      "claim_sem_f1": 0.020081306045705623,
+      "evidence_f1": 0.02037617554858934,
+      "table_evidence_f1": 0.023510971786833857,
+      "text_evidence_f1": 1.0
+    }
+  },
+  "by_family_counts": {
+    "lookup_text": 669,
+    "insight": 535,
+    "lookup_table": 572,
+    "arithmetic": 605
+  },
+  "under_evaluated": [
+    {
+      "qa_id": "672b53a1e5",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "86df41eb2c",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 6743 != recomputed 6753 within ULP/rounding",
+        "gold mismatch: answer_value 6743 != gold 6753 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "e4305282c5",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9610630e30",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cbd5a43c24",
+      "family": "lookup_table",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "02916eb824",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "fd25af14cf",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "086df47e19",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "289ddeaec7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "17665c4a68",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cd07f27ff0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "5fdd280336",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=1806 vs gold=1803 (after canonicalization)"
+      ]
+    },
+    {
+      "qa_id": "62ad4d4ee6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3adb34e4f9",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "20a1e2620e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c0426a3da4",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "aaa65316ce",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "7084f61fe1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 7.0 != recomputed 7.094529140760832643489594473 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c934c8a58d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "169157150e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9cbe9c09be",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "d26232d41b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "3894ac2c71",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 1.5 != recomputed -1.5 within ULP/rounding",
+        "recompute mismatch: recomputed -1.5 != gold 1.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2849d93cc2",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e9bee5d62d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "61fb3c956f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "45f1ef8d69",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 16.2 != recomputed 16.12434631028471818710052295 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "787a89a568",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "44f96fa90d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "781164db56",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "422b7e39fa",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "abd61ff718",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 44.8 != recomputed 44.89833734817984266293819382 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f795ec592b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "1c1cb80dfd",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "c124ed1e6b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f8e25cc1ee",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8b93c76dba",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 16.3 != recomputed 16.24793744171030920439055886 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "00869e778d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3996ea004a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c508089af7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e12d22e7b0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "gold mismatch: answer_value 0.71 != gold 42.86 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "e99c471ae2",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a642963d3c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a7a876cf34",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -14.7 != recomputed -15.00 within ULP/rounding",
+        "gold mismatch: answer_value -14.7 != gold -15.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f15283dd0e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "07c4142319",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "670da57914",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "806cfba8aa",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "30b1308655",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 1.8 != recomputed 1.740506329113924050632911392 within ULP/rounding",
+        "recompute mismatch: recomputed 1.740506329113924050632911392 != gold -1.7 within ULP/rounding",
+        "gold mismatch: answer_value 1.8 != gold -1.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "4114f80215",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "2d2eab9ec8",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "6c6b9690a8",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -22.1 != recomputed 22.03703703703703703703703704 within ULP/rounding",
+        "recompute mismatch: recomputed 22.03703703703703703703703704 != gold -22.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ac71ab7af4",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "96632643fe",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "647f85dd8b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3da05dd870",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c03d3110ec",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8fde3955da",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 12.4 != recomputed 12.30002384029511775851035798 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a237e9ade0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 391094.0 != recomputed 401094.0 within ULP/rounding",
+        "gold mismatch: answer_value 391094.0 != gold 401094 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a6e66c9798",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ce1896f9c5",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 4.7 != recomputed 4.648649410636963176851201398 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "d2725a4755",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "53b00c4cfc",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ab04cd40a9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e55c0c83b5",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9325a1ac16",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "82c8f85dcd",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b0829a19c7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "09a0f49421",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "7e8cc0ed5a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "4ad260a40c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "baf73174c6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "dee0480a43",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "68a8dbb677",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "081f85bbec",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -21.7 != recomputed 21.78748194867870499512460040 within ULP/rounding",
+        "recompute mismatch: recomputed 21.78748194867870499512460040 != gold -21.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "27f957ed1b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0dfa2095af",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "89e2cf002c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cd129bd0a8",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "c19ae013f2",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ff8d2a6cc6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8d5f380e7c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7867ffd1ab",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -17.6 != recomputed -17.80538302277432712215320911 within ULP/rounding",
+        "gold mismatch: answer_value -17.6 != gold -17.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "1731b00cbb",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -17.6 != recomputed -17.80538302277432712215320911 within ULP/rounding",
+        "gold mismatch: answer_value -17.6 != gold -17.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "910f36649d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "05d50f142f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 40.6 != recomputed 40.31132503594945752314160897 within ULP/rounding",
+        "gold mismatch: answer_value 40.6 != gold 40.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "9f0a802bfe",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "ad073bf95b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "08faaf89c5",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "08189a10e6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 0.6 != recomputed -1.248340266513658549144662555 within ULP/rounding",
+        "gold mismatch: answer_value 0.6 != gold -1.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "eaaf24def6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cbab8cfad0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "49521ad253",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0094e6bd27",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "13caee4fef",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "760d4f596d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1937892948",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=468000 vs gold=479302 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "2985e12226",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "bd81e369de",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "5d6208e96e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9326a78e83",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "4dfc8f2ff3",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 1000.0 != recomputed 998.0 within ULP/rounding",
+        "gold mismatch: answer_value 1000.0 != gold 998 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f92d357089",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f926d5ae66",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "fb6df713b6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -13.3 != recomputed -13.19369853204439670605084139 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "37a85d8cee",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "d1e376089f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a86cb10db9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "214028fc61",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "e16f91c6f1",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "80900d0891",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2e0e4b153f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cb3183d8e5",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "aae6a0e159",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "6789daf47b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "aedd45b571",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "358599435d",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "300799ae54",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "97de0e4cb5",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "6d96772ce9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e008b35ded",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1ff63c866f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "db1ef097f3",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 7814.0 != recomputed 7804.0 within ULP/rounding",
+        "gold mismatch: answer_value 7814.0 != gold 7804.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "cec4438e23",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b94c51414b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "153d98bca0",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "db416fc482",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=6200000.0 vs gold=6297110 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "0a1d809205",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "793f5997d0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -16.7 != recomputed -16.78557117539895319968108530 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2958edfbd7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "gold mismatch: answer_value 63.1 != gold 43.82 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a8739c04e8",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5623dbd46c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ad53ba30e5",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5ca46bb0dd",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a64716457f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -3.4 != recomputed -0.4269959332960521099984090743 within ULP/rounding",
+        "gold mismatch: answer_value -3.4 != gold -0.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "41935b9e10",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "8929e49fc4",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=1812 vs gold=1818 (after canonicalization)"
+      ]
+    },
+    {
+      "qa_id": "e7e93b164e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f3de0f798a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "115a84fd13",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "e5cab90a21",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5cfe03a2a0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 1.7 != gold -1.7 within ULP/rounding",
+        "gold mismatch: answer_value 1.7 != gold -1.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ae9676a2a6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1184ca4709",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "84d49aea80",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -25.0 != recomputed 24.99734999407645734737524707 within ULP/rounding",
+        "recompute mismatch: recomputed 24.99734999407645734737524707 != gold -25.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "6651c86bdf",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7bc2ba2d77",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "bc1816358c",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "b28dc12d90",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e3cc6fd8bd",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "a255b7d5e7",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "4ab2d5cdf1",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='Units'→'unit' vs gold='Thousand vehicles'→'thousand'"
+      ]
+    },
+    {
+      "qa_id": "10bdec019e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "91b999b9c2",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "8df562c65a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "fd6c49c0ec",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 34.0 != recomputed 33.93207828265727635945012528 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "afd0643dad",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8a66a7eb1a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "85fd008ca5",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 84.7 != recomputed 84.92275493624872635144438631 within ULP/rounding",
+        "gold mismatch: answer_value 84.7 != gold 84.9 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "24a81418b2",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1fb0852d30",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "296e9bbbcd",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "19311c225d",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 9.0 != recomputed 4.431367839558064128737840759 within ULP/rounding",
+        "gold mismatch: answer_value 9.0 != gold 4.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "86b890c4c5",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "794066a822",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cf12fca083",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "3919bf5111",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0bd070bd05",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 33.5 != recomputed 33.56151880248265790434465133 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "973808fdb8",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=11000000.0 vs gold=10956 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "ece1b3967e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0623e4e0c2",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "07f4dcd5fe",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8cdc55e382",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "gold mismatch: answer_value 0.5 != gold -1.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "3d64ffb069",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ed17c970d7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "338c349e9c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a4adeba195",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "44633d9941",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 3.4 != recomputed 3.724462750563219520953476144 within ULP/rounding",
+        "recompute mismatch: recomputed 3.724462750563219520953476144 != gold -3.7 within ULP/rounding",
+        "gold mismatch: answer_value 3.4 != gold -3.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "7a55b89a6c",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=1200000.0 vs gold=1243066 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "370f7b0b07",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -3.4 != recomputed -3.269970616798227047486242187 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "033fb862d2",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 28.9 != recomputed 28.82839688319043397534805071 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "bcf8a4a847",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "4d6ceab98b",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "9e22e36354",
+      "family": "arithmetic",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='arithmetic' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "eb0ac1cea4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 10.9 != recomputed 12.07888203110056455232572453 within ULP/rounding",
+        "gold mismatch: answer_value 10.9 != gold 12.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "fca0a04438",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "923031fe23",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 21.67590752170729155769431949 != gold 36.4 within ULP/rounding",
+        "gold mismatch: answer_value 21.7 != gold 36.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ea7192bcfa",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3f06ab6b1c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c72d6422bd",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "d1ed7b2b9d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "718ffb9493",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "bc9e06dee3",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3b19677af8",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2d4f90f1c7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "098cade488",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "a0a3f4a7bf",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 2.2 != gold -2.2 within ULP/rounding",
+        "gold mismatch: answer_value 2.2 != gold -2.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "34f96ed67b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 85.1 != recomputed 85.01987854067153549857361666 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "815d74958a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "11813a75f7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 4.0 != gold -4.0 within ULP/rounding",
+        "gold mismatch: answer_value 4.0 != gold -4.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "e59c7b6a65",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=143000 vs gold=141410 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "0ab6ae2880",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 2.2 != recomputed 2.438352988902089188954246472 within ULP/rounding",
+        "gold mismatch: answer_value 2.2 != gold 2.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "55a62b1a1f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 3000 != recomputed 3366.0 within ULP/rounding",
+        "gold mismatch: answer_value 3000 != gold 3366 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "e88d5e5a6b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5b620ca325",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "fae50ca2a1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -22.1 != recomputed -22.17573221757322175732217573 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "1da81275c8",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -20400.0 != recomputed -20500.0 within ULP/rounding",
+        "gold mismatch: answer_value -20400.0 != gold -20500 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "501f57cb42",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "d0cf9f737b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "01042dc6ed",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=1000000.0 vs gold=1693 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "530193ceec",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "dde715ea44",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -34.8 != recomputed -34.72915201643058857672258871 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "796aab0ed8",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -34.8 != recomputed -34.72915201643058857672258871 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "0679d2c224",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2a9f53627f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "a99e952ee8",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -20.0 != recomputed -20.05649717514124293785310734 within ULP/rounding",
+        "gold mismatch: answer_value -20.0 != gold -20.06 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "6d7bf41489",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 25.7 != recomputed 30.58737563107082755159280801 within ULP/rounding",
+        "gold mismatch: answer_value 25.7 != gold 30.6 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ffbb71b632",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -27.5 != recomputed -27.43628185907046476761619190 within ULP/rounding",
+        "gold mismatch: answer_value -27.5 != gold -27.44 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "b15dd84aa0",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b4dd264625",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=11296 vs gold=10693 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "3c5dbaa571",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -13.9 != recomputed -13.97425583266291230893000805 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "9c708e5475",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9d7c174023",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -24.7 != recomputed -24.57951070336391437308868502 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c1ab6e0ef9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0b6befb368",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "fae1fe15d9",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='Units'→'unit' vs gold='Thousand vehicles'→'thousand'"
+      ]
+    },
+    {
+      "qa_id": "cedf9ffdae",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "f5a6efca57",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 13156.0 != gold -13156 within ULP/rounding",
+        "gold mismatch: answer_value 13156 != gold -13156 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "95910f01a0",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c910c40212",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 7.0 != recomputed 9.0 within ULP/rounding",
+        "recompute mismatch: recomputed 9.0 != gold -9.0 within ULP/rounding",
+        "gold mismatch: answer_value 7.0 != gold -9.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f34d191e76",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "7228eb8383",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 4.3 != gold -4.3 within ULP/rounding",
+        "gold mismatch: answer_value 4.3 != gold -4.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "0dca669c88",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5760d36954",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "be79a75a38",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "07e3f50f1f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -9.6 != recomputed -9.455976627793199334234563520 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ce1ab466c1",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2b3fa3c3f5",
+      "family": "arithmetic",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='arithmetic' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "103a4188da",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 11971 != recomputed 12071 within ULP/rounding",
+        "gold mismatch: answer_value 11971 != gold 12071 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "e628e9feb9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "08d6b1aba9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2bd63d559b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "893831085b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "97f3eaaa20",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 5301.1 != recomputed 5204.685835995740149094781683 within ULP/rounding",
+        "gold mismatch: answer_value 5301.1 != gold 5204.68 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "93fe5854a6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5f60769e31",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2bced82be4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -37.1 != recomputed -37.31859450957963969116385473 within ULP/rounding",
+        "gold mismatch: answer_value -37.1 != gold -37.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "76e581efc4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 1.3 != recomputed -1.3 within ULP/rounding",
+        "recompute mismatch: recomputed -1.3 != gold 1.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "212f007e27",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "2ad3ee7c2a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8873b635db",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 20.8 != recomputed 20.74385520743855207438552074 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "56c40d13c6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -35.3 != recomputed -35.23016871511984257556695377 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "41ae02d890",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "60c977aa3e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b771265703",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "0f301b12a9",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "ff8ad0fa35",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "87125762c7",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=1700000.0 vs gold=1580322 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "510f3b6598",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c1b8d8fa6b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "27e45ae67b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "22ddb6cdca",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3da8ce3f41",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 48.0 != recomputed 47.94728839330968068930562595 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "8ab76cbd21",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2fad8f2a60",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='thousand'→'thousand' vs gold=''→'unit'"
+      ]
+    },
+    {
+      "qa_id": "e24eb83650",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c6321f2e52",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "345cfcf007",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 28.1 != recomputed 27.82342560935259733098047866 within ULP/rounding",
+        "gold mismatch: answer_value 28.1 != gold 27.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "1df8e1340c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7c8bbefb3e",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "c7352de90b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -10.4 != recomputed 10.30377668308702791461412151 within ULP/rounding",
+        "recompute mismatch: recomputed 10.30377668308702791461412151 != gold -10.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "e69fd30fd1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 14.1 != recomputed 17.50367381604930984291761280 within ULP/rounding",
+        "recompute mismatch: recomputed 17.50367381604930984291761280 != gold -17.5 within ULP/rounding",
+        "gold mismatch: answer_value 14.1 != gold -17.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "7a4df6e0ad",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -17.4 != recomputed -17.50367381604930984291761280 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "8f5c071f14",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "80dc543a08",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0841782f0b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3b0747a5cb",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 32.5 != recomputed 32.60567266306147224368171284 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f47d4d20d9",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -6.2 != recomputed 6.224845720418567212235041588 within ULP/rounding",
+        "recompute mismatch: recomputed 6.224845720418567212235041588 != gold -6.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "e48f7b7aee",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "08850b5a7b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 54.7 != recomputed 54.80609593579463813756802835 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "dc8ff9ac4b",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "763003a43d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "354317754e",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -4.7 != recomputed 4.623087378882917035577558579 within ULP/rounding",
+        "recompute mismatch: recomputed 4.623087378882917035577558579 != gold -4.6 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "583b9852ca",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a67c56b637",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f34ddd8fda",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -3.1 != recomputed 3.1 within ULP/rounding",
+        "recompute mismatch: recomputed 3.1 != gold -3.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "4dd5397d13",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "accc38feca",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -13.1 != recomputed 13.11526921829386960752513785 within ULP/rounding",
+        "recompute mismatch: recomputed 13.11526921829386960752513785 != gold -13.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "5a57517004",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "38a28babf7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c2dde2e10b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -18.1 != recomputed -18.04670912951167728237791932 within ULP/rounding",
+        "gold mismatch: answer_value -18.1 != gold -18.05 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a316639b6a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "15c029447d",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -15.7 != recomputed 15.74349117595666608422156212 within ULP/rounding",
+        "recompute mismatch: recomputed 15.74349117595666608422156212 != gold -15.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "3b36dbef4b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 4.9 != recomputed 4.776119402985074626865671642 within ULP/rounding",
+        "gold mismatch: answer_value 4.9 != gold 4.776 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "8741923f53",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "554e1992e5",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "d264c5f569",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 6.9 != recomputed 7.395648525876595639111232116 within ULP/rounding",
+        "gold mismatch: answer_value 6.9 != gold 7.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "d51c14d089",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 113.1 != recomputed 113.5397361822740651913223591 within ULP/rounding",
+        "gold mismatch: answer_value 113.1 != gold 113.53 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a44fe3f8a6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -3.9 != recomputed 3.985722784057108863771564545 within ULP/rounding",
+        "recompute mismatch: recomputed 3.985722784057108863771564545 != gold -3.985 within ULP/rounding",
+        "gold mismatch: answer_value -3.9 != gold -3.985 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "12d9f3eb74",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1f059c1df4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 18.9 != recomputed 19.21215845836512107597976887 within ULP/rounding",
+        "gold mismatch: answer_value 18.9 != gold 19.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "1a7e8b89e6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "09185cc568",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "be87f9dc39",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "bc93f2f456",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -5.0 != recomputed -4.935395500334347160206216700 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "3bd3325eb9",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -5.0 != recomputed 4.935395500334347160206216700 within ULP/rounding",
+        "recompute mismatch: recomputed 4.935395500334347160206216700 != gold -4.9 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "1c1c2e4a2d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "517a3badd4",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7332ad001c",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "4ee81457c7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "e66d4b2df7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "b3802c5d51",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed -0.2587028548086960468388326601 != gold -9.7 within ULP/rounding",
+        "gold mismatch: answer_value -0.3 != gold -9.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "4d53c5607c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a95f2db185",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b95a8103cb",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 21.0 != recomputed 21.10370774072185791389040277 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "5bc0b66480",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 20.0 != recomputed 19.81308411214953271028037383 within ULP/rounding",
+        "gold mismatch: answer_value 20.0 != gold 19.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "b4e15152fe",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "549f846c8f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "317ceceb57",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 21.0 != recomputed 21.10370774072185791389040277 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "6793905064",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 22.1 != recomputed 22.36384704519119351100811124 within ULP/rounding",
+        "gold mismatch: answer_value 22.1 != gold 22.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c2c3307f40",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0f8e07713f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 10.5 != recomputed 10.37308868501529051987767584 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "dd69f06cc4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "ca5b0a05e8",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=9400000.0 vs gold=9362 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "d8d5fe665f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a821e5be51",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 21.7 != recomputed 21.63881590017733020956029874 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2f58d5a6c7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "22bdbe1eff",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e30e56e7ed",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2c4fda5688",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 32.0 != recomputed 32.05607497494660110748298712 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c5244c562b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f1214a6f5e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e00201a2f2",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ea64da7135",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 16.2 != recomputed 16.10970703561673925293886148 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "20dff286ed",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 45.7 != recomputed 45.41728210093357550230036961 within ULP/rounding",
+        "gold mismatch: answer_value 45.7 != gold 45.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2e12d6fc95",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c25a52d393",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "bfdce56639",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5ba0247092",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ec0ac72dc6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "1d7d6160fb",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "faf283d23d",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 28.5 != recomputed 28.63247863247863247863247863 within ULP/rounding",
+        "gold mismatch: answer_value 28.5 != gold 28.63 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a82ddf3a4b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "866919c436",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 220.5 != recomputed 220.2760374103332425315536185 within ULP/rounding",
+        "gold mismatch: answer_value 220.5 != gold 220.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "aed817bb2b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "6c81d30eab",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -23.7 != recomputed -23.83610127960794990471004628 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "01c080f417",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 19.1 != recomputed 19.81308411214953271028037383 within ULP/rounding",
+        "recompute mismatch: recomputed 19.81308411214953271028037383 != gold 17.1 within ULP/rounding",
+        "gold mismatch: answer_value 19.1 != gold 17.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "da9e782333",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ab18219113",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "0f312cda23",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "6c2311adf3",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "0b282f4a18",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "6d71c1b337",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0d61d7f057",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 10.3 != recomputed 1.360575172915908263560247543 within ULP/rounding",
+        "gold mismatch: answer_value 10.3 != gold 1.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c3f057cd4d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7a67b5f47e",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 0.8 != recomputed 0.7359968226781348127738268111 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "166d7a98c3",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -2.1 != recomputed 2.940601892833239427595193605 within ULP/rounding",
+        "recompute mismatch: recomputed 2.940601892833239427595193605 != gold -2.94 within ULP/rounding",
+        "gold mismatch: answer_value -2.1 != gold -2.94 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "855707732e",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 0.6 != recomputed 0.7359968226781348127738268111 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "9ab3510f38",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -22.5 != recomputed -22.32830935006478892450385324 within ULP/rounding",
+        "gold mismatch: answer_value -22.5 != gold -22.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "b3f7af0745",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3ca9ff5be1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 18.2 != recomputed 18.12865497076023391812865497 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "840df9fcb4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 12.0 != recomputed 12.07767067792212975712945778 within ULP/rounding",
+        "recompute mismatch: recomputed 12.07767067792212975712945778 != gold -12.1 within ULP/rounding",
+        "gold mismatch: answer_value 12.0 != gold -12.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2fb9727b49",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9788b93fae",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "95f8579447",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ca5025dba6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "a556f45827",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "fa14779d7c",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "1afd301814",
+      "family": "lookup_table",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "8322cb7b7d",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 25.02 != gold -25.02 within ULP/rounding",
+        "gold mismatch: answer_value 25.02 != gold -25.02 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "d9d183ff98",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "gold mismatch: answer_value 95.0 != gold 103.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "21220ad805",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "gold mismatch: answer_value 0.1467 != gold 14.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ff1424f6b6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "43730a195c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5b48009162",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c5631aea70",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "ac96a56180",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -17066.0 != recomputed -16766.0 within ULP/rounding",
+        "gold mismatch: answer_value -17066.0 != gold -16766 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "5adb35a712",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "1461304db7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 11.5 != recomputed -11.5 within ULP/rounding",
+        "gold mismatch: answer_value 11.5 != gold -11.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "446fd2139e",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "a74e9c417e",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -0.7 != recomputed 0.7 within ULP/rounding",
+        "recompute mismatch: recomputed 0.7 != gold -0.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "696364ffaf",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "570181507a",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 4.5 != recomputed 4423.0 within ULP/rounding",
+        "gold mismatch: answer_value 4.5 != gold 4423 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "8f39def770",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "76cdc261b7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 1.052 != gold 1052 within ULP/rounding",
+        "gold mismatch: answer_value 1.1 != gold 1052 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "85ec52ab5f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 2.7 != recomputed 2659.0 within ULP/rounding",
+        "gold mismatch: answer_value 2.7 != gold 2659 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "7eb2c87deb",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f4f0d55d66",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -4148.0 != recomputed -4110.0 within ULP/rounding",
+        "gold mismatch: answer_value -4148.0 != gold -4110 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "83e48e5af1",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "a937651662",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "81c3ea0e9c",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "236aba9411",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=381900000000.0 vs gold=44515 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "9f75d65e43",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ffd97ddd6d",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 20.5 != recomputed -20.52620468633057629200330077 within ULP/rounding",
+        "gold mismatch: answer_value 20.5 != gold -20.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "d6c042fcbc",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ee420a17a4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -23.3 != recomputed 22.7 within ULP/rounding",
+        "gold mismatch: answer_value -23.3 != gold 22.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "8b213c7c70",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3ed61b0607",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 50.3 != recomputed 50.50498681872096276534958959 within ULP/rounding",
+        "gold mismatch: answer_value 50.3 != gold 50.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ae1a23da24",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -23.1 != recomputed -47.95841368323970822503563344 within ULP/rounding",
+        "recompute mismatch: recomputed -47.95841368323970822503563344 != gold 52.0 within ULP/rounding",
+        "gold mismatch: answer_value -23.1 != gold 52.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "99609b5364",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0e4fc3171c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "59213ae848",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 7.705 != gold 7705.0 within ULP/rounding",
+        "gold mismatch: answer_value 7.7 != gold 7705.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "603aad3bd0",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "47b37477d6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -4149.0 != recomputed -4115.0 within ULP/rounding",
+        "gold mismatch: answer_value -4149.0 != gold -4115 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "617f2296d6",
+      "family": "arithmetic",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='arithmetic' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "08fb16bedb",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5fa9956cd9",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 0.9324324324324323064280496713 != gold 93.2 within ULP/rounding",
+        "gold mismatch: answer_value 0.93 != gold 93.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a9d48f576b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "263516ae62",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "66c012a89f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "f929d7abc5",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "43a954ade1",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "e48a1b0d81",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "30527ac0e6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "58d08d3c77",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "daa53a58d4",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "d073af0062",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "25b35c5f92",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2b365348f6",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "77dc64b753",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "91b72331f9",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "693d6e630c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5dc6d79010",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 73.5 != recomputed 64.06804552686329702606780076 within ULP/rounding",
+        "gold mismatch: answer_value 73.5 != gold 64.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "5c55dd7234",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "545cda0e1a",
+      "family": "lookup_table",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "ec8de48c72",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "c25e5f9ce9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0535f3f355",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 1.8 != recomputed 1.863642330701573429852033832 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "eea39243a1",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "afec205e84",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 28.9 != recomputed 28.82769404508534943317552013 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2c70aad02e",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=32100000000.0 vs gold=32080 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "6d297540e2",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=217300000000.0 vs gold=32080 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "04a66d11df",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 5.2 != recomputed 5.370339957300049269173920184 within ULP/rounding",
+        "gold mismatch: answer_value 5.2 != gold 5.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "38dd67bc1e",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -4.9 != recomputed -4.821192052980132450331125828 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "d0f5e1a54b",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "9b5c3fbdb1",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "b933da5734",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 0.5 != recomputed 507.0 within ULP/rounding",
+        "recompute mismatch: recomputed 507.0 != gold -507 within ULP/rounding",
+        "gold mismatch: answer_value 0.5 != gold -507 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "e5717ef235",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -50.0 != recomputed 34.20502092050209205020920502 within ULP/rounding",
+        "recompute mismatch: recomputed 34.20502092050209205020920502 != gold -65.8 within ULP/rounding",
+        "gold mismatch: answer_value -50.0 != gold -65.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "b6574ba8bf",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7c3e0898b8",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='€ billion'→'€ billion' vs gold='€ million'→'€ million'"
+      ]
+    },
+    {
+      "qa_id": "b37339ed65",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "4c63e74b65",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 13402.0 != recomputed 13502.0 within ULP/rounding",
+        "gold mismatch: answer_value 13402.0 != gold 13502 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ac7399b30a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8e33aacd9e",
+      "family": "arithmetic",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='arithmetic' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "93b56a32ca",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -2.8 != recomputed 5.140032948929159802306425041 within ULP/rounding",
+        "recompute mismatch: recomputed 5.140032948929159802306425041 != gold -5.1 within ULP/rounding",
+        "gold mismatch: answer_value -2.8 != gold -5.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ff890b2ca4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -5.2 != recomputed 5.140032948929159802306425041 within ULP/rounding",
+        "recompute mismatch: recomputed 5.140032948929159802306425041 != gold -5.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "cb93023c6c",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "5144839cb3",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 163.0 != recomputed 163.4359400998336106489184692 within ULP/rounding",
+        "gold mismatch: answer_value 163.0 != gold 163.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f31bdd14d1",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1689958f2b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "08b1c822af",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 1.8 != recomputed 1.863642330701573429852033832 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "5acb0f52bb",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "dd6aa59682",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 1397.1 != recomputed 1392.647058823529411764705882 within ULP/rounding",
+        "gold mismatch: answer_value 1397.1 != gold 1392.6 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2fbf424008",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 12.5 != recomputed 13.5 within ULP/rounding",
+        "recompute mismatch: recomputed 13.5 != gold -13.5 within ULP/rounding",
+        "gold mismatch: answer_value 12.5 != gold -13.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "998c806c12",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='€ million'→'€ million' vs gold='€million'→'€million'"
+      ]
+    },
+    {
+      "qa_id": "836bd451c0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 15.8 != recomputed 16.13508442776735459662288931 within ULP/rounding",
+        "gold mismatch: answer_value 15.8 != gold 16.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "018c7ea4a5",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='thousands of units'→'thousands of units' vs gold='units'→'unit'"
+      ]
+    },
+    {
+      "qa_id": "3b0e281790",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "781b7e4d51",
+      "family": "lookup_table",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "ed4aa4e92f",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "43b0a5cead",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 8354.0 != recomputed 8314.0 within ULP/rounding",
+        "gold mismatch: answer_value 8354.0 != gold 8314.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f3bb4fdab9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cd4846a0ca",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "8fac1baf71",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e67a5bbf5c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "bbfdf7bf37",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "8dfa7d56fd",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "648f13e3f9",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "2e75a639a6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "24607b2636",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "5c90eb2827",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "2dc962ad0f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3783e283f0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "138d2316c6",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "fb9df0a91c",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "779cb8c41b",
+      "family": "lookup_table",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "06d1180e9a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1a0e6eea06",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "e7ac967ed5",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "ecdd2e07ff",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "3868ead904",
+      "family": "lookup_table",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "9880a8058d",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 81.5 != recomputed 81.67303907543718192143296833 within ULP/rounding",
+        "gold mismatch: answer_value 81.5 != gold 81.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c4d6610115",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 187 != recomputed 12699 within ULP/rounding",
+        "gold mismatch: answer_value 187 != gold 12699 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f70ab46610",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "123cac27a7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 3.2 != recomputed 81.81818181818181818181818182 within ULP/rounding",
+        "recompute mismatch: recomputed 81.81818181818181818181818182 != gold 3.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "84e79ecee0",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=158500000000.0 vs gold=158466 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "b834ea393e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f7af2d5a18",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "6eb512ee30",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "unit mismatch: pred='Not available'→'not available' vs gold='€ million'→'€ million'"
+      ]
+    },
+    {
+      "qa_id": "ab73ebaf6d",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "56b79d84e5",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 163.8 != recomputed 163.5097493036211699164345404 within ULP/rounding",
+        "gold mismatch: answer_value 163.8 != gold 163.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "99cf4f13dc",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "ffdd037d2b",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "6f0fd745ee",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 4.3 != recomputed -4.3 within ULP/rounding",
+        "recompute mismatch: recomputed -4.3 != gold 4.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "62c394b543",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=3700000000.0 vs gold=3739 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "f717baed6f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "bb16e7fbe1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -300 != recomputed 315.0 within ULP/rounding",
+        "recompute mismatch: recomputed 315.0 != gold -315 within ULP/rounding",
+        "gold mismatch: answer_value -300 != gold -315 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "8bbf4feeab",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 47.4 != recomputed 49.79967948717948717948717949 within ULP/rounding",
+        "gold mismatch: answer_value 47.4 != gold 49.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "357e8ad7d3",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "c634496b02",
+      "family": "lookup_text",
+      "gold_family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_text' vs gold='lookup_table'"
+      ]
+    },
+    {
+      "qa_id": "52c0e304c8",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7a0589f967",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "29a2663380",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "23f9e89191",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "d618c3df4b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "4ff2e82ae7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c21f8ec9a3",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "d52294b370",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c0fcab86c5",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "45cdf8fe9c",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "3939b8550c",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "51095359e9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "dee6c7c17c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "4081903579",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 9139 != recomputed 10139 within ULP/rounding",
+        "gold mismatch: answer_value 9139 != gold 10139 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "b31b199f5a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ecada8f35e",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -22.1 != recomputed 22.13126843657817109144542773 within ULP/rounding",
+        "recompute mismatch: recomputed 22.13126843657817109144542773 != gold -22.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "3ad2079c4f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3d5b809e31",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "2ee786f374",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "7c22619427",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5a59aa69e4",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=235849 vs gold=263134 (after canonicalization)"
+      ]
+    },
+    {
+      "qa_id": "1a0a58d168",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric",
+        "gold answer_value not numeric or missing"
+      ]
+    },
+    {
+      "qa_id": "e368fdb002",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=235849 vs gold=263134 (after canonicalization)"
+      ]
+    },
+    {
+      "qa_id": "be27c6c939",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1325b18bfb",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "9827e8226e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "6554b66e1d",
+      "family": "insight",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "bde1579d8b",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "47e8584e2f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8bdf1f259f",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "unit mismatch: pred='null'→'null' vs gold='€ million'→'€ million'"
+      ]
+    },
+    {
+      "qa_id": "f201ded959",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0eaa20de01",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 2.7 != recomputed 4.136363636363636363636363636 within ULP/rounding",
+        "gold mismatch: answer_value 2.7 != gold 4.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "fa3cc3d454",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=235800000000.0 vs gold=36656 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "7c7ae373d3",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 4.2 != recomputed 4.136363636363636363636363636 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "8f9a9c0092",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "ad5a7eff51",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "beafbb3d25",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -0.2 != recomputed -10.0 within ULP/rounding",
+        "recompute mismatch: recomputed -10.0 != gold -0.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "3da1fbbd0c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "fd05c8f255",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0ff46e790a",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 15.1 != recomputed 15.29850746268656716417910448 within ULP/rounding",
+        "gold mismatch: answer_value 15.1 != gold 15.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "72e4f01278",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c16970148c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1066fa8d49",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "99fd2ec1cb",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "3fa24318c8",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0efb80a396",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "69e2958e97",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "6eeb2532fc",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 32.6 != recomputed 32.52503128911138923654568210 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "56a9ede424",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "a3e1a8afdf",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8fb79efcc9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "4d9b5d4a90",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "ba4a950fd9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cd68655e81",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "38a2f7bde6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "636c250f73",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "84a076bf13",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "f780b19164",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "9a3fe9cf31",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "0594ff52af",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "4e5a755cb7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "4f2edc080e",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='€ million'→'€ million' vs gold=''→'unit'"
+      ]
+    },
+    {
+      "qa_id": "d4659e2495",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "d206032335",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 6.9 != recomputed 7.115993707838489881237571497 within ULP/rounding",
+        "gold mismatch: answer_value 6.9 != gold 7.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a643f8cd4f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e0e5a2383f",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=182000000000.0 vs gold=182031 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "a555f1b79c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cd2bef81a9",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=26400000000.0 vs gold=26444 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "44d5ff5074",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "768106f35c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "934ba454a4",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=3400000000.0 vs gold=3357 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "2d57b59b70",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7658ff8ba1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 17.6 != recomputed 22.29508196721311475409836066 within ULP/rounding",
+        "gold mismatch: answer_value 17.6 != gold 22.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "b1af760ba0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "345058ea9c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "da49cbf470",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "f322749d3b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "025040b2e6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "70634a6de2",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5289de582c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1690971222",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "dd0e3b2ebf",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 15.21530579081367911957188949 != gold -15.2 within ULP/rounding",
+        "gold mismatch: answer_value 15.2 != gold -15.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "6838d6416f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "c5c5be94ec",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "11725b7208",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "gold mismatch: answer_value 9.1 != gold -9.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "355b834483",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "fc81ba5faf",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "051ce7654b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8f1dda4e7e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a92703c96b",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 67.7 != recomputed 67.58620689655172413793103448 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "9ed45dca94",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric",
+        "gold answer_value not numeric or missing"
+      ]
+    },
+    {
+      "qa_id": "3ad6631259",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8ca1fe2db8",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "bbe603cb82",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "b90106fb30",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "0459391504",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "27501c1d0a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "290487d192",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "44a8c7141d",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 78.9 != recomputed 78.95766407638053875558586529 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2d47170127",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -36.5 != recomputed -36.44040095881455654826759643 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "51cedfd16f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f0c74fa0b1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -40.5 != recomputed -40.72858549392845421726288152 within ULP/rounding",
+        "gold mismatch: answer_value -40.5 != gold -40.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "0dfbc74f47",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -14.0 != recomputed -14.12946146535480220402019436 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "fbd271e4dd",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1f42031969",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 16.21539857812736348510058993 != gold -16.2 within ULP/rounding",
+        "gold mismatch: answer_value 16.2 != gold -16.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "76087c3f77",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "213259c80f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "d9ebca8e81",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -12.1 != recomputed -12.46307884856070087609511890 within ULP/rounding",
+        "gold mismatch: answer_value -12.1 != gold -12.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f38828c2f3",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "69b25675f4",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f3d5915ba5",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=6400000000.0 vs gold=5392 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "6b97e17f17",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e8ce5c1aef",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b8e55f7fbc",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "3b6db38376",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "67ed06e4dc",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 2035.0 != gold -2035 within ULP/rounding",
+        "gold mismatch: answer_value 2035.0 != gold -2035 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c80b27941b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ffb40ddb26",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9acbded09b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "73c21ac960",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 11671 != recomputed 11571 within ULP/rounding",
+        "gold mismatch: answer_value 11671 != gold 11571 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "1beefda0c6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "eedc9fb60c",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "c88709e5d4",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "290e000dce",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "unit mismatch: pred='null'→'null' vs gold='€ million'→'€ million'"
+      ]
+    },
+    {
+      "qa_id": "b2942292ef",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "f4f5ad9bab",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f60bd6a448",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9f5040b2cd",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "f17cba2fe7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "90762edcaf",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "0011204cd4",
+      "family": "lookup_table",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "7a2f625299",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cb06821885",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "cc576faa8a",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 1.1 != recomputed 2.393181723495557050095524911 within ULP/rounding",
+        "gold mismatch: answer_value 1.1 != gold 2.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "52a2aabc6c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0b1cc556e5",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "fc5eb7d4d4",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e34716984a",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 55.8 != recomputed 55.94447797223898611949305975 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "4c71e58dfd",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1081b673ab",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7f1f57de0b",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "d52879dab0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "23137844b4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 22401 != recomputed 19275 within ULP/rounding",
+        "recompute mismatch: recomputed 19275 != gold 22401 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a3bd538140",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 72.2 != recomputed 72.50364275306419816576669238 within ULP/rounding",
+        "gold mismatch: answer_value 72.2 != gold 72.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "45b4440db0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 3.2 != recomputed 3.4 within ULP/rounding",
+        "gold mismatch: answer_value 3.2 != gold 3.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "82caf767fe",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cca8fa75e8",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "d5ebc8d467",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=8.6 vs gold=10393 (after canonicalization)",
+        "unit mismatch: pred='€ billion'→'€ billion' vs gold='€ million'→'€ million'"
+      ]
+    },
+    {
+      "qa_id": "426cfc434f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3676f130af",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 20.0 != recomputed 20.15304953489437749163726344 within ULP/rounding",
+        "gold mismatch: answer_value 20.0 != gold 20.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "fc0ca08d9d",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 93.0 != recomputed 92.74851632047477744807121662 within ULP/rounding",
+        "gold mismatch: answer_value 93.0 != gold 92.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c4f8005de8",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "79230722c7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 30.1 != recomputed 55.14637966346733062929199631 within ULP/rounding",
+        "gold mismatch: answer_value 30.1 != gold 55.14 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "7092c616a0",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cdb65a8e62",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 16.9 != recomputed 17.02261306532663316582914573 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "21a28a2c4b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8e1d1f334a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "717cced7b4",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=97.36 vs gold=116.42 (after canonicalization)"
+      ]
+    },
+    {
+      "qa_id": "ae14dce34e",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=128.59 vs gold=147.65 (after canonicalization)"
+      ]
+    },
+    {
+      "qa_id": "feeb20de99",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b557c93822",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -39.8 != recomputed 39.70999482133609528741584671 within ULP/rounding",
+        "recompute mismatch: recomputed 39.70999482133609528741584671 != gold -39.7 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "373126e259",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -15.73 != recomputed 16.00 within ULP/rounding",
+        "gold mismatch: answer_value -15.73 != gold 16.0 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "b553bc6367",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2ddb5de88f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "21151a4956",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "bca1db00fb",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric",
+        "gold answer_value not numeric or missing"
+      ]
+    },
+    {
+      "qa_id": "3142729232",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "4e009258d3",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='€ million'→'€ million' vs gold=''→'unit'"
+      ]
+    },
+    {
+      "qa_id": "0296545bec",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3f6ecd2f11",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "cb45445900",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "2aa39c9266",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 3.803 != gold -3803 within ULP/rounding",
+        "gold mismatch: answer_value 3.8 != gold -3803 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "995b3199d1",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=4.8 vs gold=5236 (after canonicalization)",
+        "unit mismatch: pred='billion'→'billion' vs gold='€ million'→'€ million'"
+      ]
+    },
+    {
+      "qa_id": "b6242f8362",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "8b46f1faf7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 4197.0 != recomputed 5157 within ULP/rounding",
+        "recompute mismatch: recomputed 5157 != gold -5157 within ULP/rounding",
+        "gold mismatch: answer_value 4197.0 != gold -5157 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "435cd12382",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 4.325083943746867787534613947 != gold 24.33 within ULP/rounding",
+        "gold mismatch: answer_value 4.34 != gold 24.33 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "43306b168c",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='€ million'→'€ million' vs gold=''→'unit'"
+      ]
+    },
+    {
+      "qa_id": "95448747ba",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='€ million'→'€ million' vs gold=''→'unit'"
+      ]
+    },
+    {
+      "qa_id": "567ce1dd15",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9fa83e4bb3",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5152df5994",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "81e9d89875",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 0.8720930232558139534883720930 != gold 87.2 within ULP/rounding",
+        "gold mismatch: answer_value 0.875 != gold 87.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "9cabb27311",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='%'→'%' vs gold=''→'unit'"
+      ]
+    },
+    {
+      "qa_id": "829f035212",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b22136c127",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "91b1b20021",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='€ million'→'€ million' vs gold='€ millon'→'€ millon'"
+      ]
+    },
+    {
+      "qa_id": "d7220a2e8a",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='€ million'→'€ million' vs gold='€ millon'→'€ millon'"
+      ]
+    },
+    {
+      "qa_id": "b5ab8bda06",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0d781ad799",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 209.0 != recomputed 208.7602078693392724573125464 within ULP/rounding",
+        "gold mismatch: answer_value 209.0 != gold 208.76 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "7c34c68b6b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "6f3e587b86",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 4.4 != recomputed 4373641114.8 within ULP/rounding",
+        "gold mismatch: answer_value 4.4 != gold 4373641114.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "7d9b8e9de1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "13a4d65a54",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "54978d1a49",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "3cca88c8f8",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 0.104 != recomputed 10.40948573004274093478560596 within ULP/rounding",
+        "gold mismatch: answer_value 0.104 != gold 10.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "140fe22904",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "38a58fff5b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "c99b6dc52f",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "98844788da",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "9a78f41884",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "900b52ffe7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9db80681b0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 105.17 != recomputed 105.4794520547945205479452055 within ULP/rounding",
+        "gold mismatch: answer_value 105.17 != gold 105.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "ab087f1ce9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e812e603ad",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "39359cd695",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "17b19eb5dc",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "3c3c9a1db4",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5f09df8ff1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 7.9 != recomputed 7.619689817936614969656102495 within ULP/rounding",
+        "gold mismatch: answer_value 7.9 != gold 7.6 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "5f462991b1",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "9157da5e79",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "5ad545598a",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None"
+      ]
+    },
+    {
+      "qa_id": "2ffc05ede9",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "071858b9ee",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "3b25958223",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=22576 vs gold=27345 (after canonicalization)"
+      ]
+    },
+    {
+      "qa_id": "bd2fa72c8d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f420487cd3",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 12.9 != recomputed 13.09613928841786525359576079 within ULP/rounding",
+        "gold mismatch: answer_value 12.9 != gold 13.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "73a0275d39",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -5.5 != recomputed 951 within ULP/rounding",
+        "recompute mismatch: recomputed 951 != gold 5.45 within ULP/rounding",
+        "gold mismatch: answer_value -5.5 != gold 5.45 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "d6fa550529",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 134.2 != recomputed 133.8790931989924433249370277 within ULP/rounding",
+        "gold mismatch: answer_value 134.2 != gold 133.9 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "cd9eff67ac",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b6ea2648ae",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -23.9 != recomputed -23.98844669376070342253917133 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c989c01fc7",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "17e7f805ab",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 46.9 != recomputed 47.28800611153552330022918258 within ULP/rounding",
+        "gold mismatch: answer_value 46.9 != gold 47.3 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "245e255b82",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7bf5fb4466",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -13249.0 != recomputed 23151 within ULP/rounding",
+        "gold mismatch: answer_value -13249.0 != gold 23151 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "188978b622",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "ccbab46ab3",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=146300000000.0 vs gold=127684 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "66fca073a5",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=306200000000.0 vs gold=249894 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "56b2805063",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "176fd9d980",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 5.3 != recomputed 5.204012157201316796170341202 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "0d0d59288d",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "450a551be0",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 8.5 != recomputed 846.94 within ULP/rounding",
+        "recompute mismatch: recomputed 846.94 != gold 8.5 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "888a2cfb0c",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8e54fef8be",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 8.3 != recomputed 8.082386363636363636363636364 within ULP/rounding",
+        "gold mismatch: answer_value 8.3 != gold 8.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "c723784a3c",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred=''→'unit' vs gold='billion'→'billion'"
+      ]
+    },
+    {
+      "qa_id": "099d37b396",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e623a05f84",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 67.7 != recomputed 67.76295376977970834626124729 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2526d93581",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "18006b77ff",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -5827 != recomputed -6234 within ULP/rounding",
+        "gold mismatch: answer_value -5827 != gold -6234 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "767af0d857",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=145500000000.0 vs gold=28336 (after canonicalization)",
+        "missing unit in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "e8115a872f",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "bab397983d",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -27500 != recomputed -27473 within ULP/rounding",
+        "gold mismatch: answer_value -27500 != gold -27473 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "b91e5d22e7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 4.7 != recomputed 4.751619870410367170626349892 within ULP/rounding",
+        "recompute mismatch: recomputed 4.751619870410367170626349892 != gold -52.59 within ULP/rounding",
+        "gold mismatch: answer_value 4.7 != gold -52.59 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "a9aae4de68",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -14.8 != recomputed -14.73183510271611746863366883 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "e68bc596f0",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0adb90a7ee",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 14.9 != recomputed 15.18404907975460122699386503 within ULP/rounding",
+        "gold mismatch: answer_value 14.9 != gold 15.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "7c3a7b3a73",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b10166fc5c",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "missing canonical or parsed value in prediction or gold"
+      ]
+    },
+    {
+      "qa_id": "d499f4ff97",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "7cc9f6efad",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "bf3776d51c",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=61129 vs gold=61250 (after canonicalization)"
+      ]
+    },
+    {
+      "qa_id": "501a3791ee",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "b3b98d040f",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "c95dcc5150",
+      "family": "lookup_table",
+      "gold_family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_table' vs gold='arithmetic'"
+      ]
+    },
+    {
+      "qa_id": "006d5a7f05",
+      "family": "lookup_text",
+      "gold_family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='lookup_text' vs gold='lookup_table'"
+      ]
+    },
+    {
+      "qa_id": "1dd4397c90",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=219 vs gold=61 (after canonicalization)",
+        "unit mismatch: pred='€ million'→'€ million' vs gold=''→'unit'"
+      ]
+    },
+    {
+      "qa_id": "9ff6383903",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "0929284392",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "c4f04bca10",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "d1669c0f31",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "c1b7d39fa9",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "43dc611097",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred='%'→'%' vs gold=''→'unit'"
+      ]
+    },
+    {
+      "qa_id": "3423c59e61",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "1d6f84c995",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "073add02dc",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "0c75778cc4",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "22959a4be1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "gold mismatch: answer_value 8397747 != gold 8693208 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "f2449d819b",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "1fafa18bc6",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "8481857e30",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "5af696af45",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "29be115391",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "d1f163796e",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "a87721ce98",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "94292fd2ce",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -39.2 != recomputed 39.17491749174917491749174917 within ULP/rounding",
+        "recompute mismatch: recomputed 39.17491749174917491749174917 != gold -39.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "287ada99bf",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 11.6 != recomputed 11.83252427184466019417475728 within ULP/rounding",
+        "gold mismatch: answer_value 11.6 != gold 11.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "780f6fa418",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "4b9ff3447e",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 74.5 != recomputed 74.39443595682815041151249322 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "5adc967f50",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "value mismatch: pred=324656 vs gold=350811 (after canonicalization)"
+      ]
+    },
+    {
+      "qa_id": "2961af4d4a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "e759825448",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 0.8 != recomputed 0.7359968226781348127738268111 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "52f5bb264a",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -3801 != recomputed -2801 within ULP/rounding",
+        "gold mismatch: answer_value -3801 != gold -2801 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "971b80ed05",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 1.4 != gold -1.4 within ULP/rounding",
+        "gold mismatch: answer_value 1.4 != gold -1.4 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "512c8140df",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -3274 != recomputed 3274 within ULP/rounding",
+        "recompute mismatch: recomputed 3274 != gold -3274 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "64f8d3ddf9",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "99cba4c47e",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -53.2 != recomputed 153.1407739764441951766685362 within ULP/rounding",
+        "recompute mismatch: recomputed 153.1407739764441951766685362 != gold -53.1 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "541777a8ae",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 72.9 != recomputed 73.19181751765565386800876695 within ULP/rounding",
+        "gold mismatch: answer_value 72.9 != gold 73.2 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "68ab79db9d",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "81f760c7c7",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "gold mismatch: answer_value 32356.0 != gold 32956 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "6dc4e9ef31",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "be977c2add",
+      "family": "insight",
+      "gold_family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "family misclassification: pred='insight' vs gold='lookup_text'"
+      ]
+    },
+    {
+      "qa_id": "7938837d1a",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value -4349.0 != recomputed -3153 within ULP/rounding",
+        "gold mismatch: answer_value -4349.0 != gold -3153 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "2c589ee2cb",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "dc7841154a",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "dc6630aae8",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "521f50b261",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 2.6 != gold -2.6 within ULP/rounding",
+        "gold mismatch: answer_value 2.6 != gold -2.6 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "8359ad45f1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "program recomputation failed or returned None",
+        "predicted answer_value not numeric"
+      ]
+    },
+    {
+      "qa_id": "ae23cf8aa1",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "recompute mismatch: recomputed 0.00800000000000002 != gold 0.8 within ULP/rounding",
+        "gold mismatch: answer_value 0.008 != gold 0.8 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "22e9cc8608",
+      "family": "lookup_table",
+      "passed": false,
+      "reasons": [
+        "unit mismatch: pred=''→'unit' vs gold='€ million'→'€ million'"
+      ]
+    },
+    {
+      "qa_id": "85c8b64659",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    },
+    {
+      "qa_id": "f53a80d281",
+      "family": "arithmetic",
+      "passed": false,
+      "reasons": [
+        "internal mismatch: answer_value 12391 != recomputed 12319 within ULP/rounding",
+        "gold mismatch: answer_value 12391 != gold 12319 within ULP/rounding"
+      ]
+    },
+    {
+      "qa_id": "7bdb070e98",
+      "family": "lookup_text",
+      "passed": false,
+      "reasons": [
+        "no paragraph id overlap between prediction and gold"
+      ]
+    }
+  ],
+  "family_accuracy": 0.9726307189542484,
+  "family_confusion": {
+    "lookup_text": {
+      "lookup_text": 669,
+      "insight": 36,
+      "lookup_table": 7,
+      "arithmetic": 4
+    },
+    "insight": {
+      "insight": 535
+    },
+    "lookup_table": {
+      "lookup_table": 572,
+      "lookup_text": 2
+    },
+    "arithmetic": {
+      "arithmetic": 605,
+      "lookup_table": 17,
+      "insight": 1
+    }
+  }
+}
